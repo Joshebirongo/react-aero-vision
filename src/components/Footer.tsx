@@ -44,7 +44,7 @@ export default function Footer() {
                     <p>Email</p>
                     <p>contact@aerovision.com</p>
                     <p className="mt-4">
-                        Â© 2026 AeroVision
+                        © 2026 AeroVision
                     </p>
                 </div>
             </div>
