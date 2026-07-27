@@ -1,6 +1,7 @@
-import Header from "./components/Header.";
+import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Statistics from "./components/Statistics";
+import AircraftComparison from "./components/AircraftComparison";
 import Fleet from "./components/Fleet";
 import News from "./components/News";
 import Footer from "./components/Footer";
@@ -11,6 +12,7 @@ export default function App() {
             <Header />
             <Hero />
             <Statistics />
+            <AircraftComparison />
             <Fleet />
             <News />
             <Footer />
